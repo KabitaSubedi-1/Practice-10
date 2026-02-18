@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kabil — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top progress bar -->
+  <div class="progress" id="progress"></div>
+
+  <header class="header" id="top">
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <span class="logo">K</span>
+        <span>Kabil</span>
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="menu" id="menu">
+        <a href="#about" class="link">About</a>
+        <a href="#skills" class="link">Skills</a>
+        <a href="#projects" class="link">Projects</a>
+        <a href="#contact" class="link">Contact</a>
+        <button class="toggle" id="themeBtn" type="button" aria-label="Toggle theme">
+          🌙
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="pill">HTML • CSS • JavaScript</p>
+        <h1>
+          Build a clean portfolio page
+          <span class="grad">for your GitHub</span>
+        </h1>
+        <p class="sub">
+          A modern landing page with dark mode, smooth scrolling, project cards, and a contact form.
+        </p>
+
+        <div class="cta">
+          <a class="btn primary" href="#projects">See Projects</a>
+          <a class="btn ghost" href="#contact">Contact Me</a>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <div class="num" data-count="12">0</div>
+            <div class="label">Projects</div>
+          </div>
+          <div class="stat">
+            <div class="num" data-count="3">0</div>
+            <div class="label">Years Learning</div>
+          </div>
+          <div class="stat">
+            <div class="num" data-count="100">0</div>
+            <div class="label">Motivation</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="card">
+          <div class="card-top">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <pre class="code"><code id="typeTarget"></code></pre>
+          <div class="card-bottom">
+            <span class="tag">Responsive</span>
+            <span class="tag">Dark Mode</span>
+            <span class="tag">Vanilla JS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <h2>About</h2>
+      <p class="muted">
+        Hi, I’m <b>Kabil</b>. This is a simple front-end project you can upload to GitHub and host using GitHub Pages.
+        Edit the text, add your real projects, and you’re ready.
+      </p>
+
+      <div class="grid two">
+        <div class="panel">
+          <h3>What you get</h3>
+          <ul class="list">
+            <li>✅ Smooth scrolling + active nav links</li>
+            <li>✅ Dark/light theme saved in localStorage</li>
+            <li>✅ Animated counters on scroll</li>
+            <li>✅ Project cards with filter buttons</li>
+            <li>✅ Contact form validation (front-end)</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>How to customize</h3>
+          <ol class="list">
+            <li>Change name/title in <code>index.html</code></li>
+            <li>Update colors in <code>style.css</code> variables</li>
+            <li>Add your projects in the Projects section</li>
+            <li>Deploy with GitHub Pages</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <h2>Skills</h2>
+      <div class="chips">
+        <span class="chip">HTML</span>
+        <span class="chip">CSS</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">Git & GitHub</span>
+        <span class="chip">Responsive Design</span>
+        <span class="chip">APIs (Basics)</span>
+      </div>
+
+      <div class="bars">
+        <div class="bar">
+          <div class="bar-top"><span>HTML</span><span class="muted">80%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="--w: 80%"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar-top"><span>CSS</span><span class="muted">70%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="--w: 70%"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar-top"><span>JavaScript</span><span class="muted">60%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="--w: 60%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="row">
+        <h2>Projects</h2>
+        <div class="filters" role="tablist" aria-label="Project filters">
+          <button class="filter active" data-filter="all" type="button">All</button>
+          <button class="filter" data-filter="frontend" type="button">Frontend</button>
+          <button class="filter" data-filter="java" type="button">Java</button>
+          <button class="filter" data-filter="ml" type="button">ML</button>
+        </div>
+      </div>
+
+      <div class="cards" id="projectGrid">
+        <article class="p-card" data-tags="frontend">
+          <h3>Landing Page</h3>
+          <p class="muted">Responsive page with dark mode and animations.</p>
+          <div class="pill-row">
+            <span class="mini">HTML</span><span class="mini">CSS</span><span class="mini">JS</span>
+          </div>
+          <div class="actions">
+            <a class="btn small" href="#" onclick="return false;">Live</a>
+            <a class="btn small ghost" href="#" onclick="return false;">Code</a>
+          </div>
+        </article>
+
+        <article class="p-card" data-tags="java">
+          <h3>Java OOP Practice</h3>
+          <p class="muted">Classes, inheritance, interfaces, and examples.</p>
+          <div class="pill-row">
+            <span class="mini">Java</span><span class="mini">OOP</span>
+          </div>
+          <div class="actions">
+            <a class="btn small" href="#" onclick="return false;">Details</a>
+            <a class="btn small ghost" href="#" onclick="return false;">Repo</a>
+          </div>
+        </article>
+
+        <article class="p-card" data-tags="ml">
+          <h3>Fake Review Detection</h3>
+          <p class="muted">NLP + ML classifier concept demo (add your details).</p>
+          <div class="pill-row">
+            <span class="mini">NLP</span><span class="mini">ML</span>
+          </div>
+          <div class="actions">
+            <a class="btn small" href="#" onclick="return false;">Report</a>
+            <a class="btn small ghost" href="#" onclick="return false;">Code</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <p class="muted">This form validates on the front-end. You can later connect it to EmailJS / Formspree.</p>
+
+      <form class="form" id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required minlength="2" />
+          <small class="error" data-for="name"></small>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          <small class="error" data-for="email"></small>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message..." required minlength="10"></textarea>
+          <small class="error" data-for="message"></small>
+        </div>
+
+        <button class="btn primary" type="submit">Send Message</button>
+        <p class="toast" id="toast" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container foot">
+      <span>© <span id="year"></span> Kabita. Built with vanilla JS.</span>
+      <a class="backtop" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
